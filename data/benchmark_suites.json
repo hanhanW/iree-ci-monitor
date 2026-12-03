@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:47:46.431492Z",
+  "generated_at": "2026-12-03T07:36:09.387186Z",
   "ref": "main",
   "repo": "iree-org/iree",
   "schema_version": 1,
@@ -51,14 +51,14 @@
           "kind": "other",
           "name": "onnx_ops_cpu_llvm_sync_O0.json",
           "path": "onnx_ops_cpu_llvm_sync_O0.json",
-          "size": 17242
+          "size": 17039
         },
         {
           "html_url": "https://github.com/iree-org/iree/tree/main/tests/external/iree-test-suites/onnx_ops/onnx_ops_cpu_llvm_sync_O2.json",
           "kind": "other",
           "name": "onnx_ops_cpu_llvm_sync_O2.json",
           "path": "onnx_ops_cpu_llvm_sync_O2.json",
-          "size": 17195
+          "size": 17069
         },
         {
           "html_url": "https://github.com/iree-org/iree/tree/main/tests/external/iree-test-suites/onnx_ops/onnx_ops_gpu_cuda_O0.json",
@@ -79,21 +79,21 @@
           "kind": "other",
           "name": "onnx_ops_gpu_hip_rdna3_O3.json",
           "path": "onnx_ops_gpu_hip_rdna3_O3.json",
-          "size": 17664
+          "size": 17790
         },
         {
           "html_url": "https://github.com/iree-org/iree/tree/main/tests/external/iree-test-suites/onnx_ops/onnx_ops_gpu_hip_rdna4_O3.json",
           "kind": "other",
           "name": "onnx_ops_gpu_hip_rdna4_O3.json",
           "path": "onnx_ops_gpu_hip_rdna4_O3.json",
-          "size": 17636
+          "size": 17762
         },
         {
           "html_url": "https://github.com/iree-org/iree/tree/main/tests/external/iree-test-suites/onnx_ops/onnx_ops_gpu_vulkan_rdna3_O0.json",
           "kind": "other",
           "name": "onnx_ops_gpu_vulkan_rdna3_O0.json",
           "path": "onnx_ops_gpu_vulkan_rdna3_O0.json",
-          "size": 20236
+          "size": 20679
         }
       ],
       "html_url": "https://github.com/iree-org/iree/tree/main/tests/external/iree-test-suites/onnx_ops",
