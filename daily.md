@@ -1,6 +1,6 @@
 # Daily report — 2026-12-16 (Wednesday)
 
-_Updated: 2026-12-17 14:11 PST_ — `iree-org/iree`, covering `2026-12-16 00:00 PST` → `2026-12-17 00:00 PST` (Pacific calendar day **2026-12-16 (Wednesday)**)
+_Updated: 2026-12-17 21:30 PST_ — `iree-org/iree`, covering `2026-12-16 00:00 PST` → `2026-12-17 00:00 PST` (Pacific calendar day **2026-12-16 (Wednesday)**)
 
 Snapshot of the most recently completed Pacific calendar day. Larger window than the rolling [`status.md`](status.md) — better percentile stability and small-volume labels can reach the failure-rate threshold. Refreshed each tick; content only changes when crossing midnight Pacific time, so most ticks produce no diff.
 
