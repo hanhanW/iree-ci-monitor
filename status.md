@@ -1,12 +1,15 @@
 # Status detail
 
-_Updated: 2026-12-26 13:57 PST_ — watching `iree-org/iree`, queue samples = last 10h, queued observations = up to 3d
+_Updated: 2026-12-26 21:53 PST_ — watching `iree-org/iree`, queue samples = last 10h, queued observations = up to 3d
 
 ## Per-label metrics
 
 | label | type | jobs | queued | oldest queued | seen | running | oldest running | avg | p50 | p95 | max | all-jobs fail | main-only fail | runners | SPOF |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
-| `ubuntu-24.04` | github-hosted | 2 | 0 | — | — | 0 | — | 0s | 0s | 0s | 0s | — | — | 0 |  |
+| `ubuntu-24.04-arm` | github-hosted | 3 | 0 | — | — | 2 | [44m11s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484259) | 4s | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484259) | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484290) | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484290) | 0% (0/1) | — | 3 |  |
+| `macos-15` | github-hosted | 2 | 0 | — | — | 1 | [44m11s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484243) | 3s | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484286) | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484243) | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484243) | 0% (0/1) | — | 2 |  |
+| `ubuntu-24.04` | github-hosted | 8 | 0 | — | — | 2 | [44m11s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484230) | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484255) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484283) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484283) | 0% (0/6) | 0% (0/1) | 8 |  |
+| `windows-2022` | github-hosted | 2 | 0 | — | — | 1 | [44m11s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484304) | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484288) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484304) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484304) | 0% (0/1) | — | 2 |  |
 
 ## Longest observed queued jobs (last 3d)
 
@@ -18,7 +21,21 @@ Aggregated by workflow file/name, job name, and exact `runs-on` label set. This 
 
 | workflow | job | labels | type | jobs | queued | oldest queued | seen | running | avg | p50 | p95 | max | runners |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| `.github/workflows/pull_request_greeter.yml` | pr-greeter | `ubuntu-24.04` | github-hosted | 2 | 0 | — | — | 0 | 0s | 0s | 0s | 0s | 0 |
+| `.github/workflows/candidate_release.yml` | Build / linux-aarch64 :: Build main-dist-linux Package | `ubuntu-24.04-arm` | github-hosted | 1 | 0 | — | — | 1 | 5s | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484259) | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484259) | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484259) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / linux-aarch64 :: Build py-runtime-pkg Package | `ubuntu-24.04-arm` | github-hosted | 1 | 0 | — | — | 0 | 5s | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484290) | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484290) | [5s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484290) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / linux-aarch64 :: Build py-compiler-pkg Package | `ubuntu-24.04-arm` | github-hosted | 1 | 0 | — | — | 1 | 4s | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484296) | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484296) | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484296) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / macos :: Build py-compiler-pkg Package | `macos-15` | github-hosted | 1 | 0 | — | — | 1 | 4s | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484243) | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484243) | [4s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484243) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / linux-x86_64 :: Build py-core-pkg Package | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 0 | 3s | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484236) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484236) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484236) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / linux-x86_64 :: Build py-runtime-pkg Package | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 0 | 3s | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484283) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484283) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484283) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / linux-x86_64 :: Build py-tf-compiler-tools-pkg Package | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 0 | 3s | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484244) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484244) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484244) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / macos :: Build py-runtime-pkg Package | `macos-15` | github-hosted | 1 | 0 | — | — | 0 | 3s | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484286) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484286) | [3s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484286) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / linux-x86_64 :: Build main-dist-linux Package | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 1 | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484255) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484255) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484255) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / linux-x86_64 :: Build py-compiler-pkg Package | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 1 | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484230) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484230) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484230) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / setup_metadata | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 0 | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973401054) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973401054) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973401054) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / windows :: Build py-compiler-pkg Package | `windows-2022` | github-hosted | 1 | 0 | — | — | 1 | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484304) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484304) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484304) | 1 |
+| `.github/workflows/candidate_release.yml` | Build / windows :: Build py-runtime-pkg Package | `windows-2022` | github-hosted | 1 | 0 | — | — | 0 | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484288) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484288) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973484288) | 1 |
+| `.github/workflows/candidate_release.yml` | Compute versions | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 0 | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973348490) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973348490) | [2s](https://github.com/iree-org/iree/actions/runs/52060869118/job/160973348490) | 1 |
+| `.github/workflows/schedule_candidate_release.yml` | Tag candidate release | `ubuntu-24.04` | github-hosted | 1 | 0 | — | — | 0 | 2s | [2s](https://github.com/iree-org/iree/actions/runs/52060800303/job/160973125614) | [2s](https://github.com/iree-org/iree/actions/runs/52060800303/job/160973125614) | [2s](https://github.com/iree-org/iree/actions/runs/52060800303/job/160973125614) | 1 |
 
 ## Per-runner metrics (self-hosted, last 7d)
 
@@ -26,8 +43,8 @@ Only runners that served at least one label with ≤ 15 distinct runners in the 
 
 | runner | labels | jobs | ok | fail | cancelled | fail rate | running | last seen |
 |---|---|---:|---:|---:|---:|---:|:---:|---:|
-| `shark75-ci` | `Linux,X64,gfx1201`, `Linux,X64,gfx1201,persistent-cache`, `Linux,X64,iree-r9700`, `self-hosted,persistent-cache,Linux,X64` | 275 | 274 | 0 | 1 | 0% |  | 1d08h ago |
-| `shark55-ci` | `Linux,X64,gfx1100`, `Linux,X64,gfx1100,persistent-cache`, `Linux,X64,rdna3`, `self-hosted,persistent-cache,Linux,X64` | 318 | 318 | 0 | 0 | 0% |  | 1d08h ago |
+| `shark75-ci` | `Linux,X64,gfx1201`, `Linux,X64,gfx1201,persistent-cache`, `Linux,X64,iree-r9700`, `self-hosted,persistent-cache,Linux,X64` | 275 | 274 | 0 | 1 | 0% |  | 1d16h ago |
+| `shark55-ci` | `Linux,X64,gfx1100`, `Linux,X64,gfx1100,persistent-cache`, `Linux,X64,rdna3`, `self-hosted,persistent-cache,Linux,X64` | 318 | 318 | 0 | 0 | 0% |  | 1d16h ago |
 
 ## Alerts
 
